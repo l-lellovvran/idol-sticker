@@ -1,0 +1,114 @@
+{
+  "style": "dopamine",
+  "title": "高饱和多巴胺贴纸主题库 (Dopamine Pop)",
+  "themes": {
+    "01": {
+      "id": "01",
+      "slug": "yellow-star-wink",
+      "name": "明黄星星波普",
+      "bg_type": "stars_burst",
+      "bg_colors": ["#FFED29", "#0F2BFF", "#E82CFF"],
+      "outline": "#1EE3FF",
+      "decos": ["whiskers", "sparkle_star", "pixel_heart"],
+      "diecut_decos": ["anger_mark", "sparkle_star", "burst_star"],
+      "default_tag": "100% CUTE",
+      "tag_colors": ["#FF2E93", "#FFFFFF"]
+    },
+    "02": {
+      "id": "02",
+      "slug": "purple-comic-burst",
+      "name": "紫黄漫画爆炸",
+      "bg_type": "comic_rays",
+      "bg_colors": ["#A61BFF", "#FFE600", "#2DFF6A"],
+      "outline": "#FFFFFF",
+      "decos": ["glow_star", "burst_star", "doodle_triangles"],
+      "diecut_decos": ["pop_question", "flower", "burst_star"],
+      "default_tag": "POP!",
+      "tag_colors": ["#FFE600", "#1A1A1A"]
+    },
+    "03": {
+      "id": "03",
+      "slug": "barbie-pink-dream",
+      "name": "芭比粉问号萌趣",
+      "bg_type": "pink_dream",
+      "bg_colors": ["#FF49B2", "#FF9AD5", "#3BFF6F"],
+      "outline": "#14D9FF",
+      "decos": ["pop_question", "pixel_heart", "sparkle_star"],
+      "diecut_decos": ["sparkle_star", "sweat_drop", "burst_star"],
+      "default_tag": "SO SWEET",
+      "tag_colors": ["#FFFFFF", "#FF2E93"]
+    },
+    "04": {
+      "id": "04",
+      "slug": "retro-stripe-iconic",
+      "name": "红蓝条纹潮酷",
+      "bg_type": "bold_stripes",
+      "bg_colors": ["#E62626", "#25A9E0", "#FFE600"],
+      "outline": "#FFFFFF",
+      "decos": ["doodle_triangles", "text_tag"],
+      "diecut_decos": ["sweat_drop", "sparkle_star", "pixel_heart"],
+      "default_tag": "SOOO ICONIC",
+      "tag_colors": ["#FFE600", "#1C2BFF"]
+    },
+    "05": {
+      "id": "05",
+      "slug": "strawberry-polka",
+      "name": "草莓波点旋涡",
+      "bg_type": "polka_red",
+      "bg_colors": ["#DC1E1E", "#FFFFFF", "#FF7AC6"],
+      "outline": "#FFE600",
+      "decos": ["spiral", "pixel_heart", "sparkle_star"],
+      "diecut_decos": ["flower", "sparkle_star", "burst_star"],
+      "default_tag": "YUMMY!",
+      "tag_colors": ["#FFE600", "#DC1E1E"]
+    },
+    "06": {
+      "id": "06",
+      "slug": "lemon-halftone-pop",
+      "name": "柠檬黄半调网点",
+      "bg_type": "halftone_cross",
+      "bg_colors": ["#F2FF26", "#2B44FF", "#FF3B30"],
+      "outline": "#FF8C1A",
+      "decos": ["text_tag", "burst_star"],
+      "diecut_decos": ["sprout", "sparkle_star", "pixel_heart"],
+      "default_tag": "ALL GOOD",
+      "tag_colors": ["#4CB8FF", "#162066"]
+    },
+    "07": {
+      "id": "07",
+      "slug": "emerald-cat-ears",
+      "name": "翠绿波点发光猫耳",
+      "bg_type": "polka_green",
+      "bg_colors": ["#0E9F3C", "#D9FFE3", "#88FF00"],
+      "outline": "#7B61FF",
+      "decos": ["glow_cat_ears", "glow_star", "text_tag"],
+      "diecut_decos": ["burst_star", "sparkle_star", "sprout"],
+      "default_tag": "NICE DAY",
+      "tag_colors": ["#F2FF26", "#0D5C25"]
+    },
+    "08": {
+      "id": "08",
+      "slug": "sky-polka-sweet",
+      "name": "天蓝波点清新甜酷",
+      "bg_type": "polka_sky",
+      "bg_colors": ["#4BB3FF", "#FFFFFF", "#FF2E93"],
+      "outline": "#FF2E93",
+      "decos": ["text_tag", "sparkle_star", "pixel_heart"],
+      "diecut_decos": ["sparkle_star", "anger_mark", "flower"],
+      "default_tag": "MY BIAS",
+      "tag_colors": ["#FF2E93", "#FFFFFF"]
+    },
+    "09": {
+      "id": "09",
+      "slug": "zigzag-wow-burst",
+      "name": "多层锯齿波普爆炸",
+      "bg_type": "zigzag_burst",
+      "bg_colors": ["#9B1BFF", "#FFE600", "#FF2A2A"],
+      "outline": "#B5FF3B",
+      "decos": ["text_tag", "pixel_heart"],
+      "diecut_decos": ["spiral", "burst_star", "sparkle_star"],
+      "default_tag": "SAY WOW!",
+      "tag_colors": ["#F2FF26", "#1A1A1A"]
+    }
+  }
+}

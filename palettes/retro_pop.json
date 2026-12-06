@@ -1,0 +1,167 @@
+{
+  "style": "retro-pop",
+  "title": "复古波普大头贴配色库 (Risograph Duotone)",
+  "groups": [
+    {
+      "id": "pop-contrast",
+      "name": "A组 · 波普撞色（精选8色，复古冲击感；支持任意扩充张数）",
+      "palettes": ["01", "02", "03", "04", "13", "14", "15", "16"]
+    },
+    {
+      "id": "candy-pop",
+      "name": "B组 · 元气糖果（精选4色，鲜亮百搭）",
+      "palettes": ["05", "06", "07", "08"]
+    },
+    {
+      "id": "film-soft",
+      "name": "C组 · 清透胶片（精选4色，日韩温柔耐看）",
+      "palettes": ["09", "10", "11", "12"]
+    }
+  ],
+  "palettes": {
+    "01": {
+      "id": "01",
+      "slug": "mint-pink",
+      "name": "复古绿粉",
+      "group": "pop-contrast",
+      "dark": "#15804A",
+      "light": "#F6CCF2",
+      "desc": "翠绿暗部 × 樱花粉亮部"
+    },
+    "02": {
+      "id": "02",
+      "slug": "red-sky",
+      "name": "红蓝汽水",
+      "group": "pop-contrast",
+      "dark": "#C6241B",
+      "light": "#47B5F0",
+      "desc": "正红暗部 × 天空蓝亮部"
+    },
+    "03": {
+      "id": "03",
+      "slug": "cobalt-lemon",
+      "name": "蓝黄波普",
+      "group": "pop-contrast",
+      "dark": "#212688",
+      "light": "#F7EC3B",
+      "desc": "克莱因蓝暗部 × 柠檬黄亮部"
+    },
+    "04": {
+      "id": "04",
+      "slug": "magenta-butter",
+      "name": "玫紫奶油",
+      "group": "pop-contrast",
+      "dark": "#B4347B",
+      "light": "#FAF2B8",
+      "desc": "玫紫暗部 × 奶油黄亮部"
+    },
+    "13": {
+      "id": "13",
+      "slug": "orange-aqua",
+      "name": "橘子海盐",
+      "group": "pop-contrast",
+      "dark": "#D93B18",
+      "light": "#7EE2EA",
+      "desc": "烈焰橙暗部 × 冰川青亮部"
+    },
+    "14": {
+      "id": "14",
+      "slug": "violet-lemon",
+      "name": "紫罗兰柠檬",
+      "group": "pop-contrast",
+      "dark": "#4D1E96",
+      "light": "#F7F168",
+      "desc": "深电紫暗部 × 荧光浅黄亮部"
+    },
+    "15": {
+      "id": "15",
+      "slug": "emerald-apricot",
+      "name": "复古森橘",
+      "group": "pop-contrast",
+      "dark": "#0D6B4B",
+      "light": "#FFC470",
+      "desc": "深翠绿暗部 × 杏桃暖橙亮部"
+    },
+    "16": {
+      "id": "16",
+      "slug": "crimson-mint",
+      "name": "西瓜薄荷",
+      "group": "pop-contrast",
+      "dark": "#C91F4E",
+      "light": "#A8F0C6",
+      "desc": "正玫红暗部 × 冰薄荷绿亮部"
+    },
+    "05": {
+      "id": "05",
+      "slug": "tangerine-butter",
+      "name": "橘子汽水",
+      "group": "candy-pop",
+      "dark": "#D8381E",
+      "light": "#FCE277",
+      "desc": "橘红暗部 × 鹅黄亮部"
+    },
+    "06": {
+      "id": "06",
+      "slug": "forest-lime",
+      "name": "青提抹茶",
+      "group": "candy-pop",
+      "dark": "#116A2E",
+      "light": "#B9DB58",
+      "desc": "墨绿暗部 × 嫩草绿亮部"
+    },
+    "07": {
+      "id": "07",
+      "slug": "berry-peach",
+      "name": "草莓奶昔",
+      "group": "candy-pop",
+      "dark": "#D4245C",
+      "light": "#F8BBD0",
+      "desc": "莓红暗部 × 蜜桃粉亮部"
+    },
+    "08": {
+      "id": "08",
+      "slug": "plum-lavender",
+      "name": "葡萄香芋",
+      "group": "candy-pop",
+      "dark": "#4B2778",
+      "light": "#D6B4F0",
+      "desc": "深紫暗部 × 薰衣草紫亮部"
+    },
+    "09": {
+      "id": "09",
+      "slug": "navy-aqua",
+      "name": "海盐苏打",
+      "group": "film-soft",
+      "dark": "#0E4B8A",
+      "light": "#5EC4F0",
+      "desc": "藏青暗部 × 湖蓝亮部"
+    },
+    "10": {
+      "id": "10",
+      "slug": "indigo-mint",
+      "name": "薄荷蓝调",
+      "group": "film-soft",
+      "dark": "#1F30A8",
+      "light": "#D7F5C2",
+      "desc": "靛蓝暗部 × 浅薄荷绿亮部"
+    },
+    "11": {
+      "id": "11",
+      "slug": "espresso-cream",
+      "name": "焦糖拿铁",
+      "group": "film-soft",
+      "dark": "#522B2B",
+      "light": "#FCE8A6",
+      "desc": "深棕咖暗部 × 奶油米黄亮部"
+    },
+    "12": {
+      "id": "12",
+      "slug": "cobalt-white",
+      "name": "蓝白胶片",
+      "group": "film-soft",
+      "dark": "#2B4EA2",
+      "light": "#F7F8FA",
+      "desc": "复古蓝暗部 × 奶白亮部"
+    }
+  }
+}
