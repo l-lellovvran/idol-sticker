@@ -23,7 +23,7 @@ description: >-
    - 为了抠图边缘最干净、五官质感最清晰，请尽量上传**画质清晰、头部在画面中占比明显**（如大头照、近景自拍、胸像/半身清晰照）的照片。
    - 若用户上传的是远景全身照或头部占比过小，生成前友善提醒用户清晰度会受影响。
 3. **轮廓质检与随机应变（每次出图前必须目视检查）**：
-   - 每次运行脚本后，**必须用 `read_file` 检查生成的 `00_cutout.png` 和成品图轮廓**，绝不能把有明显瑕疵的图直接交给用户！
+   - 每次运行脚本后，**必须用看图/读取图片工具（如 `read_file`）检查生成的 `00_cutout.png` 和成品图轮廓**，绝不能把有明显瑕疵的图直接交给用户！
    - `--head-only` 已内置**「头部凸包 ∩ 原人像」智能补缺算法**：当去掉围巾/高领后在发尾与下巴之间产生凹陷空缺时，会自动顺着头部凸包补回那一小块真实的围巾/发际过渡像素，既保留完整头发又消除难看的空缺凹口。
    - **所有照片默认全局修流畅（不限背景与构图）**：无论全身、半身还是大头，也无论背景干净还是杂乱，抠图后**一律自动执行轮廓流畅化与杂边清理**（去除裤脚/鞋边/发丝外围的细长阴影拖尾、地板杂线、半透明毛刺与小凸起），确保人像本体与异形外框都干净顺滑。
    - 若人脸或下巴仍有大块遮挡缺损，则随机应变改用保留自然过渡边或向用户说明并提供备选方案；若用户指出局部凹陷或鼓包，引导用户用系统画笔圈出位置并说明「往外补全（保留一点衣物过渡）」还是「裁掉」，按用户意图精准精修（**切忌擅自切掉用户的头发**）。
@@ -31,6 +31,8 @@ description: >-
 ---
 
 ## 标准交互流程（两阶段「先试色、再扩量」）
+
+> **路径说明**：下文命令中的 `<SKILL_DIR>` 表示**本 `SKILL.md` 所在的技能根目录**（如 `~/.agents/skills/idol-sticker`、`~/.workbuddy/skills/idol-sticker` 或客户端导入后的技能目录），运行时请自动替换为实际目录，切勿写死。
 
 用户第一次做图时**根本不知道不同配色公式套在自己偶像脸上是什么效果**，因此**第一轮不要让用户提前选配色公式**！必须严格按以下两阶段执行：
 
@@ -50,11 +52,11 @@ description: >-
        - 若图里有**领结/西装/特色衣领**：问「要**纯大头（沿真实头发与下巴轮廓去掉西装）**（`--head-only`）、**带一点领结**，还是**保留西装半身**？」
        - 若图里有**手势/道具/帽子**：主动确认手势/道具是否一起保留进贴纸轮廓里。
 3. **检查环境并同时生成「12 色试色全家福 + 3 种质感对比参考图」**
-   - 若 `.venv` 尚未初始化，先运行：`bash ~/.agents/skills/idol-sticker/scripts/setup_env.sh`
+   - 若 `<SKILL_DIR>/.venv` 尚未初始化，先运行：`bash "<SKILL_DIR>/scripts/setup_env.sh"`
    - 运行试色命令（自动生成 **3 种配色公式 × 各 4 个代表案例 = 12 张实图**，并附带 `--texture-preview` 生成 **3 种质感实图对比卡**）：
      ```bash
-     ~/.agents/skills/idol-sticker/.venv/bin/python \
-       ~/.agents/skills/idol-sticker/scripts/retro_pop.py \
+     "<SKILL_DIR>/.venv/bin/python" \
+       "<SKILL_DIR>/scripts/retro_pop.py" \
        --input "<输入照片路径>" \
        --output-dir "<输出目录>" \
        --shape diecut \
@@ -84,8 +86,8 @@ description: >-
 - **未指定张数时务必先追问**：如果用户在第二阶段只说了配色公式（例如「我要撞色」「只要头部的撞色」）但**没有说明要生成几张/几种搭配**，先简短问一句（或用 `ask_question` 给常见选项：`4张` / `8张（推荐）` / `12张` / `16张` / 自定义张数），确认后再生成。
 - **按喜欢的配色公式扩量生成**：若裁切范围不变，直接复用第一阶段抠好的 `00_cutout.png`（加 `--skip-rembg` 秒出）；若用户要求「改成只要头部」且第一阶段保留了全身/半身，直接用原图加 `--head-only`（去衣纯大头）秒出新图：
   ```bash
-  ~/.agents/skills/idol-sticker/.venv/bin/python \
-    ~/.agents/skills/idol-sticker/scripts/retro_pop.py \
+  "<SKILL_DIR>/.venv/bin/python" \
+    "<SKILL_DIR>/scripts/retro_pop.py" \
     --input "<第一阶段的 00_cutout.png>" \
     --skip-rembg \
     --output-dir "<新输出目录>" \
@@ -124,8 +126,8 @@ description: >-
    - 顺带问一句：「贴纸上的潮流小文字标签需要换成偶像名字或自定义应援词吗？（不填则自动用内置潮词如 `SOOO ICONIC` / `SAY WOW!`）」。
    - 直接运行首轮 **9 宫格实图试样**（自动自由组合 9 套原创底纹+大图形+贴片方案）：
      ```bash
-     ~/.agents/skills/idol-sticker/.venv/bin/python \
-       ~/.agents/skills/idol-sticker/scripts/dopamine.py \
+     "<SKILL_DIR>/.venv/bin/python" \
+       "<SKILL_DIR>/scripts/dopamine.py" \
        --input "<输入照片路径>" \
        --output-dir "<输出目录>" \
        --shape rect \

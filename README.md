@@ -26,14 +26,14 @@
 npx skills add l-lellovvran/idol-sticker
 ```
 
-或将本仓库克隆到你的 Agent Skills 目录（如 `~/.agents/skills/idol-sticker`）。
+或将本仓库下载/克隆到你所用 Agent 的 Skills 目录（如 `~/.agents/skills/idol-sticker`、`~/.workbuddy/skills/idol-sticker`），或在支持 `SKILL.md` 的桌面 Agent（如 WorkBuddy、豆包工作等）中直接导入整个技能文件夹。
 
 安装完成后，直接在支持 Agent Skills 的工具中上传照片并说「做偶像贴纸」「做复古大头贴」「做多巴胺贴纸」即可触发完整两阶段交互流程。
 
 ## 运行环境与依赖
 
 - Python 3.9+（macOS / Linux）
-- 首次运行时执行 `bash ~/.agents/skills/idol-sticker/scripts/setup_env.sh` 自动创建本地 `.venv` 虚拟环境并安装所需依赖：
+- 首次运行时在技能目录下执行 `bash scripts/setup_env.sh` 自动创建本地 `.venv` 虚拟环境并安装所需依赖：
   - `pillow`、`numpy`、`scipy`、`scikit-image`、`opencv-python-headless`、`rembg[cpu]`、`onnxruntime`
 - 首次抠图时 `rembg` 会自动下载分割模型到本地 `~/.u2net/`，之后可完全离线运行。
 
